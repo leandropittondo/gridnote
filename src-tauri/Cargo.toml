@@ -1,0 +1,23 @@
+[package]
+name = "gridnote"
+version = "0.1.0"
+description = "Spreadsheets as light as notes"
+license = "MIT"
+edition = "2024"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["macos-private-api"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+
+[profile.release]
+codegen-units = 1
+lto = true
+strip = true
+
+# Stripped macro libraries fail to load on this macOS.
+[profile.release.build-override]
+strip = false

@@ -1,0 +1,25 @@
+{
+  "name": "gridnote",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Spreadsheets as light as notes",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@formulajs/formulajs": "^4.6.1",
+    "@tauri-apps/api": "^2.13.0",
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
